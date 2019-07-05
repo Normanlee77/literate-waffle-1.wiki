@@ -1,1 +1,1 @@
-httpa://waffle.Zzzip-literate-waffle/README.md
+https://waffle.Zzzip-literate-waffle/README.md
